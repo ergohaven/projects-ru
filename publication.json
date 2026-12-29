@@ -861,7 +861,7 @@
         "prototypes/sm62-exploded-layers-v02/scene.json": "473d5d5a708a4f9d1e324a4b366f80f7e32665a360ee3f3af0a8872007734328",
         "robots.txt": "f4f1b6322396664ccdff8dc476938303667efa15806a9f0a56bb13545ca05074",
         "sitemap.xml": "f8ce733bdf66b110da56abb856f8040b32fc565f6dad34f1b0e6ae59d0d4fcdc",
-        "sm62/index.html": "ce6add4aff8cf2678eeefe72f3793d18e62ac43003039d558aba255d2f74c4a0",
+        "sm62/index.html": "7c87d0c008f94e403890b379ee6fa4cc3831222e53d3397b66cf06116bfb8499",
         "videos/products/phenom/entropy-demo-en-dark.mp4": "b52d988e1384dbe46bf9597b2f95d317f4f5fa882335de5401330a61485933a5",
         "videos/products/phenom/entropy-demo-en-light.mp4": "11268e360e87a9d2cb9b4c3f4c8b5efbd7708ab2ffca7f7e6be00ae2c714a2aa",
         "videos/products/sm62/entropy/entropy_sm62_en_dark.jpg": "b3d5849f68f59ee51aaee4e34c71d304a1c9571064b309897e359bd810de6405",
@@ -1745,8 +1745,8 @@
         "videos/products/sm62/portability-original-loop-v01/sm62-folding-poster.jpg": "312b39e736d25012d98a54f25873c6271dc4bed8db335ac6a6f6cabaa5cfd5b5"
       }
     },
-    "source_sha": "98f698364ed0271cc7cc4fffa4177ad6a3a348ce"
+    "source_sha": "37d8a26b0e8fa76d11c97591128eb6515ab582cb"
   },
-  "source_sha": "98f698364ed0271cc7cc4fffa4177ad6a3a348ce",
+  "source_sha": "37d8a26b0e8fa76d11c97591128eb6515ab582cb",
   "workflow_sha256": "9b16130d1e2bef5e8f9741673122bc90c11edb0f39ff808c2be5ecdac59155ff"
 }
